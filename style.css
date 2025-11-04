@@ -1,0 +1,128 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width: 360px;
+    border-radius: 10px;
+    border: 1px solid rgb(224, 224, 224);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 20px;
+    align-items: center;
+}
+
+.atas {
+    justify-content: center;
+    text-align: center;
+}
+
+.h2 {
+    justify-content: center;
+    align-items: center;
+}
+
+.button-ggl-aple{
+    justify-content: space-around;
+    display: flex;
+    padding-top: 30px;
+
+}
+
+.google{
+    color: black;
+    border: 1px solid rgb(224,224,224);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: capitalize;
+    box-shadow: 2px solid black;
+}
+
+.apple {
+    color: black;
+    border: 1px solid rgb(224,224,224);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.garis{
+        text-align: center;
+        border-bottom: 1px solid rgb(157, 156, 156);
+        line-height: 1px;
+        margin: 20px 0;
+        font-size: 13px;
+        color: rgb(149, 146, 146);
+}
+.garis span{
+        background: #fff;
+        padding: 0 10px;
+    }
+
+.email{
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px solid rgb(212, 210, 210);
+}
+.btn-email{
+    padding-left: 10px;
+    height: 28px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    
+}
+.pass{
+    display: flex;
+    flex-direction: column;
+    padding-top: 10px;
+    position: relative;
+}
+.forgot{
+    color: rgb(46, 46, 255);
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+.password{
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-bottom: 5px;
+}
+.enter-password i{
+    font-size: 1.25rem;
+    position: absolute;
+    right: 10px;
+    top: 70%;
+    transform: translateY(-0%);
+    cursor: pointer;
+}
+.pw{
+    border:1px solid rgb(184, 181, 181);
+    border-radius: 5px;
+    width: 96%;
+    padding-left: 10px;
+    height: 28px;
+}
+
+.button{
+    background-color: rgb(57, 119, 227);
+    color: white;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+.remember-me{
+    padding-top: 20px;
+}
